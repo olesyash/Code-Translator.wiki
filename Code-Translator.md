@@ -1,6 +1,4 @@
   
-
-## Code Translator
 This a final project for Jerusalem College of Engineering (Azrieli) as part of Software Engineering studies.
 
 ### Main Idea
